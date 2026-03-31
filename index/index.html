@@ -1,29 +1,32 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Academic Department</title>
+    <title>Beranda Academic Department</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
 <header>
-    <h1>Academic Department</h1>
-    <nav>
-        <a href="../index/index.html">Home</a> |
-        <a href="../matakuliah/matakuliah.html">Mata Kuliah</a> |
-        <a href="../dosen/dosen.html">Dosen</a>
+    <nav class="container">
+        <div class="logo"><h1>Academic Department</h1></div>
+        <ul>
+            <li><a href="../index/index.html" class="active">Beranda</a></li>
+            <li><a href="../matakuliah/matakuliah.html">Mata Kuliah</a></li>
+            <li><a href="../dosen/dosen.html">Profil Dosen</a></li>
+        </ul>
     </nav>
 </header>
 
-<section>
-    <h2>Selamat Datang</h2>
-    <p>Website ini menampilkan informasi profil departemen, daftar mata kuliah, dan data dosen.</p>
-</section>
+<main class="container">
+    <section class="hero">
+        <h1>Selamat Datang di Academic Department</h1>
 
-<section>
-    <h3>Profil Departemen</h3>
-    <p>Departemen ini berfokus pada pengembangan ilmu teknologi dan pendidikan berkualitas.</p>
-</section>
+        <div class="btn-group">
+            <a href="../matakuliah/matakuliah.html" class="btn">Lihat Mata Kuliah</a>
+            <a href="../dosen/dosen.html" class="btn">Profil Dosen</a>
+        </div>
+    </section>
+</main>
 
 <footer>
     <p>&copy; 2026 Academic Department</p>
